@@ -179,7 +179,7 @@ make coverage
 
 - parse: Core parsing infrastructure
 - parse_expression: Expression parsing
-- parse_choy: Unicode support
+- parse_bok: Unicode support
 - common: Common utilities
 
 ## License
